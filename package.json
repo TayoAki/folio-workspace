@@ -1,0 +1,18 @@
+{
+  "name": "folio-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node test-cloud.js && node test.js && python3 fixture.py && node integration.js && python3 test_server.py",
+    "start": "python3 server.py"
+  },
+  "devDependencies": {
+    "xml-js": "1.6.11"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.0.0"
+  }
+}
