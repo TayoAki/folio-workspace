@@ -1,0 +1,13 @@
+.engines/
+bin/
+__pycache__/
+*.pptx
+*.xlsx
+*.docx
+node_modules/
+playwright-*/
+playwright_*/
+.venv/
+node-compile-cache/
+.env*
+.vercel/
